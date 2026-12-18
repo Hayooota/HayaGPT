@@ -1,0 +1,122 @@
+[
+    {
+        "date": "2026-12-17T23:33:27",
+        "model": "Transformer | Mixed influences",
+        "prompt": "the",
+        "tokens_requested": 200,
+        "run_time": 121.938,
+        "losses": [],
+        "influences": {
+            "haya": 97.0,
+            "lin": 1.0,
+            "roy": 1.0,
+            "dickinson": 1.0
+        },
+        "success": true
+    },
+    {
+        "date": "2026-12-18T03:45:27",
+        "model": "Transformer | Mixed influences",
+        "prompt": "the",
+        "tokens_requested": 200,
+        "run_time": 129.858,
+        "losses": [],
+        "influences": {
+            "haya": 97.0,
+            "lin": 1.0,
+            "roy": 1.0,
+            "dickinson": 1.0
+        },
+        "success": true
+    },
+    {
+        "date": "2026-12-18T03:49:04",
+        "model": "Transformer | Mixed influences",
+        "prompt": "the",
+        "tokens_requested": 200,
+        "run_time": 95.902,
+        "losses": [],
+        "influences": {
+            "haya": 97.0873786407767,
+            "lin": 0.9708737864077669,
+            "roy": 0.9708737864077669,
+            "dickinson": 0.9708737864077669
+        },
+        "success": true
+    },
+    {
+        "date": "2026-12-18T03:52:01",
+        "model": "Transformer | Mixed influences",
+        "prompt": "and then there were",
+        "tokens_requested": 333,
+        "run_time": 88.797,
+        "losses": [],
+        "influences": {
+            "haya": 99.00990099009901,
+            "lin": 0.0,
+            "roy": 0.0,
+            "dickinson": 0.9900990099009901
+        },
+        "success": true
+    },
+    {
+        "date": "2026-12-18T04:00:26",
+        "model": "Bigram | My poetry",
+        "prompt": "and then there were",
+        "tokens_requested": 333,
+        "run_time": 0.176,
+        "losses": [],
+        "influences": {
+            "haya": 100.0,
+            "lin": 0,
+            "roy": 0,
+            "dickinson": 0
+        },
+        "success": true
+    },
+    {
+        "date": "2026-12-18T04:00:50",
+        "model": "Bigram | My poetry",
+        "prompt": "and",
+        "tokens_requested": 333,
+        "run_time": 0.092,
+        "losses": [],
+        "influences": {
+            "haya": 100.0,
+            "lin": 0,
+            "roy": 0,
+            "dickinson": 0
+        },
+        "success": true
+    },
+    {
+        "date": "2026-12-18T04:01:07",
+        "model": "Bigram | Mixed influences",
+        "prompt": "and",
+        "tokens_requested": 333,
+        "run_time": 0.329,
+        "losses": [],
+        "influences": {
+            "haya": 98.91196834817013,
+            "lin": 0.049455984174085074,
+            "roy": 0.049455984174085074,
+            "dickinson": 0.9891196834817014
+        },
+        "success": true
+    },
+    {
+        "date": "2026-12-18T04:01:49",
+        "model": "Transformer | My poetry",
+        "prompt": "and",
+        "tokens_requested": 333,
+        "run_time": 150.092,
+        "losses": [],
+        "influences": {
+            "haya": 100.0,
+            "lin": 0,
+            "roy": 0,
+            "dickinson": 0
+        },
+        "success": true
+    }
+]
